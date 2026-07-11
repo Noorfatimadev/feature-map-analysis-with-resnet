@@ -1,0 +1,26 @@
+{
+  "data_root": "/itf-fi-ml/shared/courses/IN3310/mandatory1_data",
+  "splits_dir": "/itf-fi-ml/home/noorfa/In4310-mandatory1/outputs",
+  "outputs_dir": "/itf-fi-ml/home/noorfa/In4310-mandatory1/outputs",
+  "model_dir": "/itf-fi-ml/home/noorfa/In4310-mandatory1/saved_models",
+  "class_names": [
+    "buildings",
+    "forest",
+    "glacier",
+    "mountain",
+    "sea",
+    "street"
+  ],
+  "from_scratch": {
+    "best_run": "run3_adam_1e4",
+    "best_weights": "/itf-fi-ml/home/noorfa/In4310-mandatory1/saved_models/run3_adam_1e4_best.pth",
+    "val_mAP": 0.9384573219691399,
+    "test_mAP": 0.9475735479941445
+  },
+  "pretrained": {
+    "checkpoint": "/itf-fi-ml/home/noorfa/In4310-mandatory1/saved_models/run_pretrained_best.pth",
+    "val_mAP": 0.9753350061359112,
+    "test_mAP": 0.9772703502709827,
+    "used_imagenet_weights_when_trained": true
+  }
+}

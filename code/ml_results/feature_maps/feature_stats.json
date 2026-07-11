@@ -1,0 +1,25 @@
+{
+  "checkpoint": "/itf-fi-ml/home/noorfa/In4310-mandatory1/saved_models/run_pretrained_best.pth",
+  "seen_images": 200,
+  "selected_modules": [
+    "layer1.0.conv1",
+    "layer1.1.conv2",
+    "layer2.0.conv1",
+    "layer3.0.conv1",
+    "layer4.0.conv1"
+  ],
+  "non_positive_fraction": {
+    "layer1.0.conv1": 0.8160034677933674,
+    "layer1.1.conv2": 0.5625425502232144,
+    "layer2.0.conv1": 0.6238751096141583,
+    "layer3.0.conv1": 0.7246379743303573,
+    "layer4.0.conv1": 0.8333237005739798
+  },
+  "non_positive_percent": {
+    "layer1.0.conv1": 81.60034677933675,
+    "layer1.1.conv2": 56.254255022321445,
+    "layer2.0.conv1": 62.38751096141583,
+    "layer3.0.conv1": 72.46379743303572,
+    "layer4.0.conv1": 83.33237005739798
+  }
+}
